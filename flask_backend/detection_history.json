@@ -1,0 +1,1416 @@
+[
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.46,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 546.2,
+          "ymin": 422.4,
+          "xmax": 576.7,
+          "ymax": 499.1
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.33,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 223.2,
+          "ymin": 66.7,
+          "xmax": 352.9,
+          "ymax": 617.3
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.28,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 547.2,
+          "ymin": 406.0,
+          "xmax": 573.4,
+          "ymax": 494.7
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:05:29.830087"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.27,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 395.6,
+          "ymin": 390.0,
+          "xmax": 1277.6,
+          "ymax": 953.9
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:05:48.263409"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.88,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 307.0,
+          "ymin": 72.4,
+          "xmax": 627.3,
+          "ymax": 387.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:05:59.259019"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.85,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 0.8,
+          "ymin": 225.3,
+          "xmax": 146.8,
+          "ymax": 521.8
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.84,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 484.8,
+          "ymin": 225.5,
+          "xmax": 617.8,
+          "ymax": 552.6
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.81,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 629.4,
+          "ymin": 229.8,
+          "xmax": 777.4,
+          "ymax": 551.8
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.74,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 634.8,
+          "ymin": 231.3,
+          "xmax": 994.7,
+          "ymax": 534.2
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.73,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 128.2,
+          "ymin": 227.0,
+          "xmax": 266.6,
+          "ymax": 528.6
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.72,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 59.7,
+          "ymin": 235.7,
+          "xmax": 267.7,
+          "ymax": 534.3
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.71,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 632.4,
+          "ymin": 228.8,
+          "xmax": 882.2,
+          "ymax": 553.9
+        }
+      },
+      {
+        "label": "led bleu",
+        "confidence": 0.69,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 278.5,
+          "ymin": 231.0,
+          "xmax": 370.7,
+          "ymax": 422.4
+        }
+      },
+      {
+        "label": "led bleu",
+        "confidence": 0.55,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 389.7,
+          "ymin": 227.0,
+          "xmax": 480.3,
+          "ymax": 430.2
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:06:17.642617"
+  },
+  {
+    "detections": [
+      {
+        "label": "led rouge",
+        "confidence": 0.64,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 53.5,
+          "ymin": 224.9,
+          "xmax": 193.5,
+          "ymax": 345.4
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:07:06.352189"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.84,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 104.9,
+          "ymin": 138.2,
+          "xmax": 243.6,
+          "ymax": 279.2
+        }
+      },
+      {
+        "label": "led bleu",
+        "confidence": 0.78,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 147.7,
+          "ymin": 424.7,
+          "xmax": 420.5,
+          "ymax": 574.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:07:51.259291"
+  },
+  {
+    "detections": [
+      {
+        "label": "led rouge",
+        "confidence": 0.84,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 178.4,
+          "ymin": 366.3,
+          "xmax": 279.0,
+          "ymax": 454.7
+        }
+      },
+      {
+        "label": "led bleu",
+        "confidence": 0.72,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 302.8,
+          "ymin": 397.5,
+          "xmax": 449.0,
+          "ymax": 500.6
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.36,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 68.5,
+          "ymin": 390.4,
+          "xmax": 178.5,
+          "ymax": 454.2
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:08:20.231542"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.32,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 27.5,
+          "ymin": 256.0,
+          "xmax": 323.3,
+          "ymax": 438.3
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:09:00.598837"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.5,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 59.9,
+          "ymin": 320.8,
+          "xmax": 357.6,
+          "ymax": 474.6
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:09:17.217015"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.86,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 85.7,
+          "ymin": 166.7,
+          "xmax": 433.7,
+          "ymax": 524.1
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:09:57.096463"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-12 19:10:16.614232"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.5,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 0.0,
+          "ymin": 540.5,
+          "xmax": 480.0,
+          "ymax": 639.9
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:10:30.551094"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-12 19:11:48.940020"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.46,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 546.2,
+          "ymin": 422.4,
+          "xmax": 576.7,
+          "ymax": 499.1
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.33,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 223.2,
+          "ymin": 66.7,
+          "xmax": 352.9,
+          "ymax": 617.3
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.28,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 547.2,
+          "ymin": 406.0,
+          "xmax": 573.4,
+          "ymax": 494.7
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:31:21.035287"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.46,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 546.2,
+          "ymin": 422.4,
+          "xmax": 576.7,
+          "ymax": 499.1
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.33,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 223.2,
+          "ymin": 66.7,
+          "xmax": 352.9,
+          "ymax": 617.3
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.28,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 547.2,
+          "ymin": 406.0,
+          "xmax": 573.4,
+          "ymax": 494.7
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:33:55.142645"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.46,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 546.2,
+          "ymin": 422.4,
+          "xmax": 576.7,
+          "ymax": 499.1
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.33,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 223.2,
+          "ymin": 66.7,
+          "xmax": 352.9,
+          "ymax": 617.3
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.28,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 547.2,
+          "ymin": 406.0,
+          "xmax": 573.4,
+          "ymax": 494.7
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 19:59:45.431552"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-12 20:26:09.491758"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.88,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 307.0,
+          "ymin": 72.4,
+          "xmax": 627.3,
+          "ymax": 387.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 20:26:16.782778"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.46,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 546.2,
+          "ymin": 422.4,
+          "xmax": 576.7,
+          "ymax": 499.1
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.33,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 223.2,
+          "ymin": 66.7,
+          "xmax": 352.9,
+          "ymax": 617.3
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.28,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 547.2,
+          "ymin": 406.0,
+          "xmax": 573.4,
+          "ymax": 494.7
+        }
+      }
+    ],
+    "timestamp": "2025-08-12 20:55:46.217614"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.62,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 0.0,
+          "ymin": 0.0,
+          "xmax": 147.8,
+          "ymax": 140.2
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.27,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 1.2,
+          "ymin": 0.6,
+          "xmax": 155.6,
+          "ymax": 140.1
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 14:52:41.076929"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.62,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 0.0,
+          "ymin": 0.0,
+          "xmax": 147.8,
+          "ymax": 140.2
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 14:59:37.494424"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 14:59:47.431919"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 14:59:54.197551"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 14:59:59.635052"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.88,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 307.0,
+          "ymin": 72.4,
+          "xmax": 627.3,
+          "ymax": 387.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:00:08.103800"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.85,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 0.8,
+          "ymin": 225.3,
+          "xmax": 146.8,
+          "ymax": 521.8
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.84,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 484.8,
+          "ymin": 225.5,
+          "xmax": 617.8,
+          "ymax": 552.6
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.81,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 629.4,
+          "ymin": 229.8,
+          "xmax": 777.4,
+          "ymax": 551.8
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.74,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 634.8,
+          "ymin": 231.3,
+          "xmax": 994.7,
+          "ymax": 534.2
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.73,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 128.2,
+          "ymin": 227.0,
+          "xmax": 266.6,
+          "ymax": 528.6
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.72,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 59.7,
+          "ymin": 235.7,
+          "xmax": 267.7,
+          "ymax": 534.3
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.71,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 632.4,
+          "ymin": 228.8,
+          "xmax": 882.2,
+          "ymax": 553.9
+        }
+      },
+      {
+        "label": "led bleu",
+        "confidence": 0.69,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 278.5,
+          "ymin": 231.0,
+          "xmax": 370.7,
+          "ymax": 422.4
+        }
+      },
+      {
+        "label": "led bleu",
+        "confidence": 0.55,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 389.7,
+          "ymin": 227.0,
+          "xmax": 480.3,
+          "ymax": 430.2
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:00:20.556924"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:01:22.150481"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:01:27.666117"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:02:13.806756"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:02:39.166106"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:02:42.916136"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:02:50.306744"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      },
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.46,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 546.2,
+          "ymin": 422.4,
+          "xmax": 576.7,
+          "ymax": 499.1
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:03:30.909728"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:03:55.176496"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:04:55.022568"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:05:25.090392"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:05:46.353528"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:06:04.943388"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.85,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 170.1,
+          "ymin": 83.2,
+          "xmax": 386.0,
+          "ymax": 322.6
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.51,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 190.6,
+          "ymin": 421.0,
+          "xmax": 365.9,
+          "ymax": 542.1
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:06:37.871233"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.73,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 296.9,
+          "ymin": 170.7,
+          "xmax": 447.3,
+          "ymax": 286.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:07:46.284977"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.72,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 311.9,
+          "ymin": 167.2,
+          "xmax": 476.7,
+          "ymax": 297.9
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:08:01.572430"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.81,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 311.0,
+          "ymin": 315.9,
+          "xmax": 433.1,
+          "ymax": 405.3
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.6,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 109.4,
+          "ymin": 314.6,
+          "xmax": 202.2,
+          "ymax": 368.9
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:08:22.058319"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:09:05.946791"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:09:18.399912"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:09:30.978443"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.91,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 14.4,
+          "ymin": 14.1,
+          "xmax": 137.2,
+          "ymax": 188.4
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:11:35.290379"
+  },
+  {
+    "detections": [
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.63,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 76.4,
+          "ymin": 81.2,
+          "xmax": 125.8,
+          "ymax": 106.1
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:11:40.638252"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:12:40.636199"
+  },
+  {
+    "detections": [
+      {
+        "label": "resistance 20 kilo ohm",
+        "confidence": 0.6,
+        "definition": "A 20 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 20 kilo ohms.",
+        "box": {
+          "xmin": 38.4,
+          "ymin": 59.0,
+          "xmax": 77.9,
+          "ymax": 82.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:13:26.365709"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.91,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 14.5,
+          "ymin": 0.3,
+          "xmax": 194.0,
+          "ymax": 386.4
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:18:24.268936"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:18:39.831432"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:18:45.190193"
+  },
+  {
+    "detections": [
+      {
+        "label": "resistance 20 kilo ohm",
+        "confidence": 0.81,
+        "definition": "A 20 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 20 kilo ohms.",
+        "box": {
+          "xmin": 294.7,
+          "ymin": 347.4,
+          "xmax": 392.1,
+          "ymax": 389.0
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:18:50.065188"
+  },
+  {
+    "detections": [
+      {
+        "label": "resistance 220 kilo ohm",
+        "confidence": 0.63,
+        "definition": "A 220 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 220 kilo ohms.",
+        "box": {
+          "xmin": 76.4,
+          "ymin": 81.2,
+          "xmax": 125.8,
+          "ymax": 106.1
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:19:04.299562"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-13 15:19:08.987067"
+  },
+  {
+    "detections": [
+      {
+        "label": "resistance 20 kilo ohm",
+        "confidence": 0.6,
+        "definition": "A 20 kilo ohm resistor is a passive electronic component that resists the flow of electric current, providing a specific resistance value of 20 kilo ohms.",
+        "box": {
+          "xmin": 38.4,
+          "ymin": 59.0,
+          "xmax": 77.9,
+          "ymax": 82.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:19:18.455817"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.91,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 4.8,
+          "ymin": 0.0,
+          "xmax": 149.4,
+          "ymax": 232.5
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:19:23.705816"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.9,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 0.0,
+          "ymin": 0.0,
+          "xmax": 124.0,
+          "ymax": 240.3
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:19:27.550264"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.91,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 14.4,
+          "ymin": 14.1,
+          "xmax": 137.2,
+          "ymax": 188.4
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:19:31.831522"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.87,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 377.0,
+          "ymin": 70.7,
+          "xmax": 632.7,
+          "ymax": 614.0
+        }
+      },
+      {
+        "label": "condensateur",
+        "confidence": 0.74,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 674.6,
+          "ymin": 69.7,
+          "xmax": 972.8,
+          "ymax": 580.9
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:19:37.112765"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.8,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 83.5,
+          "ymin": 165.5,
+          "xmax": 215.9,
+          "ymax": 289.5
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:20:21.999413"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.81,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 86.5,
+          "ymin": 124.1,
+          "xmax": 235.1,
+          "ymax": 260.6
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:20:39.873365"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.74,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 122.5,
+          "ymin": 138.1,
+          "xmax": 247.1,
+          "ymax": 258.5
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:20:48.193075"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.89,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 194.7,
+          "ymin": 62.5,
+          "xmax": 261.1,
+          "ymax": 119.7
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.89,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 143.2,
+          "ymin": 46.9,
+          "xmax": 187.3,
+          "ymax": 90.8
+        }
+      },
+      {
+        "label": "led vert",
+        "confidence": 0.71,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 88.6,
+          "ymin": 57.0,
+          "xmax": 140.4,
+          "ymax": 94.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:22:42.502743"
+  },
+  {
+    "detections": [
+      {
+        "label": "led vert",
+        "confidence": 0.82,
+        "definition": "A green LED is a light-emitting diode that produces green light when an electric current passes through it.",
+        "box": {
+          "xmin": 118.1,
+          "ymin": 267.5,
+          "xmax": 404.0,
+          "ymax": 501.4
+        }
+      },
+      {
+        "label": "led rouge",
+        "confidence": 0.61,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 257.6,
+          "ymin": 457.1,
+          "xmax": 622.3,
+          "ymax": 759.7
+        }
+      }
+    ],
+    "timestamp": "2025-08-13 15:22:47.928747"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.82,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 80.7,
+          "ymin": 14.6,
+          "xmax": 184.6,
+          "ymax": 114.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-15 00:34:08.402138"
+  },
+  {
+    "detections": [
+      {
+        "label": "led bleu",
+        "confidence": 0.82,
+        "definition": "A blue LED is a light-emitting diode that produces blue light when an electric current passes through it.",
+        "box": {
+          "xmin": 80.7,
+          "ymin": 14.6,
+          "xmax": 184.6,
+          "ymax": 114.8
+        }
+      }
+    ],
+    "timestamp": "2025-08-15 00:37:09.180453"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-15 00:40:10.898160"
+  },
+  {
+    "detections": [],
+    "timestamp": "2025-08-15 00:40:32.580056"
+  },
+  {
+    "detections": [
+      {
+        "label": "led rouge",
+        "confidence": 0.84,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 293.1,
+          "ymin": 20.6,
+          "xmax": 489.1,
+          "ymax": 175.3
+        }
+      }
+    ],
+    "timestamp": "2025-08-15 00:41:31.179480"
+  },
+  {
+    "detections": [
+      {
+        "label": "condensateur",
+        "confidence": 0.62,
+        "definition": "No definition available.",
+        "box": {
+          "xmin": 0.0,
+          "ymin": 0.0,
+          "xmax": 147.8,
+          "ymax": 140.2
+        }
+      }
+    ],
+    "timestamp": "2025-08-15 00:46:13.997867"
+  },
+  {
+    "detections": [
+      {
+        "label": "led rouge",
+        "confidence": 0.84,
+        "definition": "A red LED is a light-emitting diode that produces red light when an electric current passes through it.",
+        "box": {
+          "xmin": 293.1,
+          "ymin": 20.6,
+          "xmax": 489.1,
+          "ymax": 175.3
+        }
+      }
+    ],
+    "timestamp": "2025-08-15 00:46:40.173212"
+  }
+]
